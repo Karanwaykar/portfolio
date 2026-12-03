@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karan Waykar | Developer Portfolio</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{
+  font-family:Arial,sans-serif;
+  background:#080d19;color:#f8fafc;
+  line-height:1.7
+}
+:root{--blue:#38bdf8;--purple:#818cf8;--card:#111b2e}
+header{
+  position:sticky;top:0;z-index:10;
+  padding:16px 8%;background:#080d19ed;
+  display:flex;justify-content:space-between;
+  align-items:center;border-bottom:1px solid #1e293b
+}
+.logo{font-size:25px;font-weight:bold;color:var(--blue)}
+nav{display:flex;gap:22px}
+nav a{color:#cbd5e1;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--blue)}
+section{padding:85px 10%}
+.hero{min-height:85vh;display:flex;flex-direction:column;justify-content:center}
+.tag{color:var(--blue);letter-spacing:3px;font-size:13px}
+.hero h1{font-size:clamp(40px,7vw,72px);line-height:1.2;margin:20px 0}
+.hero h1 span{color:var(--blue)}
+.hero h2{font-size:24px;color:#c4b5fd;margin-bottom:15px}
+.hero p{max-width:650px;color:#94a3b8}
+.btn{
+ display:inline-block;padding:11px 23px;margin:22px 10px 0 0;
+ background:linear-gradient(120deg,#2563eb,#7c3aed);
+ border-radius:7px;color:white;text-decoration:none;
+ transition:.3s
+}
+.btn:hover{transform:translateY(-4px)}
+.outline{background:transparent;border:1px solid var(--blue)}
+.heading{font-size:34px;margin-bottom:30px}
+.heading span{color:var(--blue)}
+.about p{max-width:850px;color:#aab8ca}
+.grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:20px
+}
+.card{
+ background:var(--card);padding:25px;border-radius:12px;
+ border:1px solid #26344b;transition:.3s
+}
+.card:hover{transform:translateY(-6px);border-color:var(--blue)}
+.card h3{color:var(--blue);margin-bottom:10px}
+.card p{color:#aab8ca;font-size:14px}
+.card a{color:var(--blue);text-decoration:none;display:inline-block;margin-top:15px}
+.project-type{font-size:12px;color:#a5b4fc;margin-bottom:10px}
+.skills .card{text-align:center;font-weight:bold}
+.education{border-left:3px solid var(--blue);padding-left:22px}
+.contact p{margin:12px 0;color:#cbd5e1}
+.contact a{color:var(--blue);text-decoration:none}
+footer{
+ background:#111b2e;padding:25px;text-align:center;
+ color:#94a3b8;font-size:14px
+}
+#top{
+ position:fixed;bottom:20px;right:20px;padding:12px;
+ border:0;border-radius:50%;background:#2563eb;color:white;
+ cursor:pointer;display:none
+}
+@media(max-width:700px){
+ header{flex-direction:column;gap:12px}
+ nav{gap:12px;flex-wrap:wrap;justify-content:center}
+ nav a{font-size:12px}
+ section{padding:65px 7%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">KARAN.</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <div class="tag">WELCOME TO MY PORTFOLIO</div>
+ <h1>Hi, I'm <span>Karan Waykar</span></h1>
+ <h2>Developer | Programmer | Tech Enthusiast</h2>
+ <p>
+  I enjoy building websites, applications and interactive projects.
+  I love exploring new technologies, solving problems and turning
+  ideas into practical digital solutions.
+ </p>
+ <div>
+  <a class="btn" href="#projects">Explore My Work</a>
+  <a class="btn outline" href="https://github.com/Karanwaykar"
+     target="_blank">Visit GitHub</a>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <h2 class="heading">About <span>Me</span></h2>
+ <p>
+  I'm Karan Waykar, a computer applications student from
+  Dhule, Maharashtra. I'm interested in game development,
+  application building and website development.
+  I enjoy learning programming languages and developing
+  practical projects that improve my technical knowledge.
+  I believe in continuous learning, creativity and problem solving.
+ </p>
+ <br>
+ <a class="btn" href="https://github.com/Karanwaykar"
+    target="_blank">Explore My GitHub</a>
+</section>
+
+<section id="skills">
+ <h2 class="heading">My <span>Skills</span></h2>
+ <div class="grid skills">
+  <div class="card">HTML</div>
+  <div class="card">CSS</div>
+  <div class="card">JavaScript</div>
+  <div class="card">Python</div>
+  <div class="card">Java</div>
+  <div class="card">C / C++</div>
+  <div class="card">PHP</div>
+  <div class="card">MySQL</div>
+ </div>
+</section>
+
+<section id="projects">
+ <h2 class="heading">My <span>Projects</span></h2>
+ <div class="grid">
+
+  <div class="card">
+   <div class="project-type">JAVASCRIPT</div>
+   <h3>Daily Expense Tracker</h3>
+   <p>A project for tracking and organising daily expenses.</p>
+   <a href="https://github.com/Karanwaykar/Daily-Expense-Tracker"
+      target="_blank">View Repository →</a>
+  </div>
+
+  <div class="card">
+   <div class="project-type">JAVASCRIPT · GAME DEVELOPMENT</div>
+   <h3>Pong Game</h3>
+   <p>A JavaScript-based Pong game project.</p>
+   <a href="https://github.com/Karanwaykar/pong-game"
+      target="_blank">View Repository →</a>
+  </div>
+
+  <div class="card">
+   <div class="project-type">PYTHON</div>
+   <h3>Python Assignment</h3>
+   <p>A collection of Python programming assignments.</p>
+   <a href="https://github.com/Karanwaykar/Python-Assignment"
+      target="_blank">View Repository →</a>
+  </div>
+
+  <div class="card">
+   <div class="project-type">PYTHON · GUI</div>
+   <h3>Text-to-Speech GUI</h3>
+   <p>A Python GUI application that converts text into speech
+      with voice settings.</p>
+   <a href="https://github.com/Karanwaykar/Text-to-Speech-TTS-GUI-application"
+      target="_blank">View Repository →</a>
+  </div>
+
+  <div class="card">
+   <div class="project-type">PYTHON</div>
+   <h3>Investment.py</h3>
+   <p>A Python project related to investment.</p>
+   <a href="https://github.com/Karanwaykar/investment.py"
+      target="_blank">View Repository →</a>
+  </div>
+
+ </div>
+</section>
+
+<section id="education">
+ <h2 class="heading">My <span>Education</span></h2>
+ <div class="education">
+  <h3>Bachelor's Degree</h3>
+  <p>Zulal Bhilajirao Patil College, Dhule, Maharashtra.</p>
+  <br>
+  <h3>Higher Secondary Education</h3>
+  <p>Zulal Bhilajirao Patil College of Arts, Commerce
+     and Science, Dhule, Maharashtra.</p>
+  <p>Completion Year: 2022</p>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <h2 class="heading">Get In <span>Touch</span></h2>
+ <div class="card">
+  <p>Email:
+   <a href="mailto:karanwaykar115@gmail.com">
+    karanwaykar115@gmail.com
+   </a>
+  </p>
+  <p>GitHub:
+   <a href="https://github.com/Karanwaykar" target="_blank">
+    github.com/Karanwaykar
+   </a>
+  </p>
+  <p>LinkedIn:
+   <a href="https://www.linkedin.com/in/karan-waykar-11948926a/"
+      target="_blank">My LinkedIn Profile</a>
+  </p>
+  <a class="btn" href="mailto:karanwaykar115@gmail.com">
+   Contact Me
+  </a>
+ </div>
+</section>
+
+<footer>
+ <p>© <span id="year"></span> Karan Waykar. All Rights Reserved.</p>
+ <p>Designed with HTML, CSS & JavaScript.</p>
+</footer>
+
+<button id="top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+ ↑
+</button>
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+const topButton = document.getElementById("top");
+
+window.addEventListener("scroll", () => {
+ topButton.style.display = window.scrollY > 300 ? "block" : "none";
+});
+</script>
+
+</body>
+</html>
